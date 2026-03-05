@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seu APOD de Aniversário</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div class="brand">
+          <span class="brand-mark">🚀</span>
+          <span class="brand-text">NASA APOD Birthday</span>
+        </div>
+      </header>
+
+      <main class="main">
+        <section class="card">
+          <h1>Descubra a imagem da NASA no dia do seu nascimento</h1>
+          <p class="subtitle">
+            Escolha sua data de nascimento e veja qual foi a
+            <strong>Astronomy Picture of the Day</strong> naquele dia.
+          </p>
+
+          <form id="apod-form" class="form">
+            <label for="birthdate" class="label">Data de nascimento</label>
+            <input
+              type="date"
+              id="birthdate"
+              name="birthdate"
+              required
+              class="input"
+            />
+            <button type="submit" class="button">
+              Ver imagem
+            </button>
+          </form>
+
+          <div id="status" class="status" aria-live="polite"></div>
+        </section>
+
+        <section id="result" class="result hidden">
+          <div class="media-wrapper">
+            <img id="apod-image" class="media hidden" alt="" />
+            <iframe
+              id="apod-video"
+              class="media hidden"
+              frameborder="0"
+              allowfullscreen
+            ></iframe>
+          </div>
+
+          <div class="info">
+            <h2 id="apod-title"></h2>
+            <p id="apod-date" class="meta"></p>
+            <p id="apod-explanation"></p>
+            <p id="apod-credit" class="credit"></p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <small>
+          Dados fornecidos pela API
+          <a href="https://api.nasa.gov/" target="_blank" rel="noreferrer"
+            >NASA Open APIs</a
+          >.
+        </small>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
